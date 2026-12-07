@@ -15,7 +15,7 @@ environments where the reward is not the point_
 
 <p align="center">
   <a href="https://github.com/Stiven-Gjekaj/RewardEnforcedLearning/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Stiven-Gjekaj/RewardEnforcedLearning/ci.yml?label=ci&style=flat-square" alt="CI"/></a>
-  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT License"/>
+  <img src="https://img.shields.io/badge/license-gpl--3.0-green?style=flat-square" alt="GPL-3.0 License"/>
 </p>
 
 <p align="center">
@@ -492,7 +492,7 @@ every claim.
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+GPL-3.0-or-later. Each copy and fork must keep this licence and publish its source. See [LICENSE](LICENSE).
 
 The environments follow Sutton and Barto, *Reinforcement Learning: An
 Introduction*, second edition, and the numbers in the documentation come from
