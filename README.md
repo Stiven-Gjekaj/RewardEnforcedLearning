@@ -14,7 +14,7 @@ environments where the reward is not the point_
 </p>
 
 <p align="center">
-  <a href="https://github.com/Stiven-Gjekaj/RewardEnforcedLearning/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Stiven-Gjekaj/RewardEnforcedLearning/ci.yml?label=ci&style=flat-square" alt="CI"/></a>
+  <a href="https://github.com/ZeroWarnings/RewardEnforcedLearning/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ZeroWarnings/RewardEnforcedLearning/ci.yml?label=ci&style=flat-square" alt="CI"/></a>
   <img src="https://img.shields.io/badge/license-gpl--3.0-green?style=flat-square" alt="GPL-3.0 License"/>
 </p>
 
@@ -149,7 +149,7 @@ with the commands.
 You need Python 3.11 or later. Nothing else.
 
 ```console
-$ git clone https://github.com/Stiven-Gjekaj/RewardEnforcedLearning
+$ git clone https://github.com/ZeroWarnings/RewardEnforcedLearning
 $ cd RewardEnforcedLearning
 $ python -m rel gaming
 ```

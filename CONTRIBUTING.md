@@ -8,7 +8,7 @@ expected of a change.
 You need Python 3.11 or later. Nothing else.
 
 ```sh
-git clone https://github.com/Stiven-Gjekaj/RewardEnforcedLearning
+git clone https://github.com/ZeroWarnings/RewardEnforcedLearning
 cd RewardEnforcedLearning
 python -m rel train q-learning --env cliff --seed 7
 ```

@@ -23,7 +23,7 @@ take a correction the same way you would like one taken.
 ## Reporting
 
 Report a problem to the maintainer through a
-[private security advisory](https://github.com/Stiven-Gjekaj/RewardEnforcedLearning/security/advisories/new),
+[private security advisory](https://github.com/ZeroWarnings/RewardEnforcedLearning/security/advisories/new),
 which is the only private channel this repository has. Reports are read by the
 maintainer alone.
 

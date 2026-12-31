@@ -1,7 +1,7 @@
 # Support
 
 - **Something is broken.** Open an
-  [issue](https://github.com/Stiven-Gjekaj/RewardEnforcedLearning/issues/new/choose)
+  [issue](https://github.com/ZeroWarnings/RewardEnforcedLearning/issues/new/choose)
   and use the bug report template. Include the full command. Every run in this
   project is reproducible from its seed, so the command is usually all that is
   needed to see the same thing you saw.

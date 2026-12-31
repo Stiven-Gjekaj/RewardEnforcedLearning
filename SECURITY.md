@@ -9,7 +9,7 @@ It writes files only when you ask it to, under the path you give to
 
 If you find something that behaves otherwise, please report it privately
 through GitHub's
-[security advisories](https://github.com/Stiven-Gjekaj/RewardEnforcedLearning/security/advisories/new)
+[security advisories](https://github.com/ZeroWarnings/RewardEnforcedLearning/security/advisories/new)
 rather than in a public issue.
 
 Two things are worth saying plainly, because they look like security
