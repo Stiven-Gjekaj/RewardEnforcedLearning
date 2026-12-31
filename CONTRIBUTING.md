@@ -1,5 +1,8 @@
 # Contributing to RewardEnforcedLearning
 
+Read the [rules of the ZeroWarnings organization](https://github.com/ZeroWarnings/.github/blob/main/CONTRIBUTING.md) first.
+They apply to this repository too.
+
 Thank you for looking. This file says how to set the project up and what is
 expected of a change.
 
