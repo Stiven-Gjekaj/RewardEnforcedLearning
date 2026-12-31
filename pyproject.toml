@@ -27,9 +27,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Stiven-Gjekaj/RewardEnforcedLearning"
-Issues = "https://github.com/Stiven-Gjekaj/RewardEnforcedLearning/issues"
-Changelog = "https://github.com/Stiven-Gjekaj/RewardEnforcedLearning/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/ZeroWarnings/RewardEnforcedLearning"
+Issues = "https://github.com/ZeroWarnings/RewardEnforcedLearning/issues"
+Changelog = "https://github.com/ZeroWarnings/RewardEnforcedLearning/blob/main/CHANGELOG.md"
 
 [project.scripts]
 rel = "rel.cli:main"
